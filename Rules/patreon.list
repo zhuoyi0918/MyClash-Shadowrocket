@@ -1,0 +1,8 @@
+# NAME: patreon
+# SOURCE: appshubcc/bett-rules@meta geo/geosite/patreon
+# UPDATED: 2026-11-30 02:40:17 (UTC+8)
+# TOTAL: 4
+DOMAIN,live-patreon-marketing.pantheonsite.io
+DOMAIN-SUFFIX,patreon.com
+DOMAIN-SUFFIX,patreoncommunity.com
+DOMAIN-SUFFIX,patreonusercontent.com

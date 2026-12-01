@@ -1,6 +1,6 @@
 # NAME: microsoft_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/microsoft
-# UPDATED: 2026-11-30 02:40:17 (UTC+8)
+# UPDATED: 2026-12-01 17:24:36 (UTC+8)
 # TOTAL: 1121
 IP-CIDR,1.186.0.0/17
 IP-CIDR,1.186.128.0/18

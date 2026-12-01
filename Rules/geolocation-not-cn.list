@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-11-30 02:40:17 (UTC+8)
-# TOTAL: 35072
+# UPDATED: 2026-12-01 17:24:36 (UTC+8)
+# TOTAL: 35073
 DOMAIN,adobeereg.com
 DOMAIN,1password.drift.click
 DOMAIN,agb9r0ad.qllfkl.com
@@ -27690,6 +27690,7 @@ DOMAIN-SUFFIX,sndh17.com
 DOMAIN-SUFFIX,sneakme.net
 DOMAIN-SUFFIX,snjulebu.com
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snow.me
 DOMAIN-SUFFIX,snowcorp.com

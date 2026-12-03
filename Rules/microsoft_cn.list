@@ -1,6 +1,6 @@
 # NAME: microsoft_cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/microsoft@cn
-# UPDATED: 2026-12-01 17:24:36 (UTC+8)
+# UPDATED: 2026-12-04 04:34:03 (UTC+8)
 # TOTAL: 189
 DOMAIN-SUFFIX,dynamics.cn
 DOMAIN-SUFFIX,engkoo.com
@@ -86,8 +86,6 @@ DOMAIN,vlportal.download.prss.microsoft.com
 DOMAIN,volic.download.prss.microsoft.com
 DOMAIN,vz.download.prss.microsoft.com
 DOMAIN,windbg.download.prss.microsoft.com
-DOMAIN-SUFFIX,microsoftnews.cn
-DOMAIN-SUFFIX,msn.cn
 DOMAIN-SUFFIX,xboxlive.cn
 DOMAIN-SUFFIX,21vbc.com
 DOMAIN-SUFFIX,21vbluecloud.com
@@ -191,3 +189,5 @@ DOMAIN-SUFFIX,microsoftreactor.com.cn
 DOMAIN-SUFFIX,reactorms.com.cn
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN-SUFFIX,microsoftnews.cn
+DOMAIN-SUFFIX,msn.cn

@@ -1,6 +1,6 @@
 # NAME: paypal
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/paypal
-# UPDATED: 2026-12-04 04:34:03 (UTC+8)
+# UPDATED: 2026-12-05 10:27:27 (UTC+8)
 # TOTAL: 245
 DOMAIN,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,account-paypal.info

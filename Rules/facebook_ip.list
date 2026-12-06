@@ -1,6 +1,6 @@
 # NAME: facebook_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/facebook
-# UPDATED: 2026-12-05 10:27:27 (UTC+8)
+# UPDATED: 2026-12-06 09:42:14 (UTC+8)
 # TOTAL: 81
 IP-CIDR,31.13.24.0/21
 IP-CIDR,31.13.64.0/18

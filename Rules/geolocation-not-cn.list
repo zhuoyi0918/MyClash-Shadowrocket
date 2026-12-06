@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-12-05 10:27:27 (UTC+8)
-# TOTAL: 35078
+# UPDATED: 2026-12-06 09:42:14 (UTC+8)
+# TOTAL: 35080
 DOMAIN,adobeereg.com
 DOMAIN,1password.drift.click
 DOMAIN,agb9r0ad.qllfkl.com
@@ -24036,6 +24036,7 @@ DOMAIN-SUFFIX,op7979.com
 DOMAIN-SUFFIX,opecloud.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapiplatform.com
 DOMAIN-SUFFIX,openapiservice.com
@@ -26788,6 +26789,7 @@ DOMAIN-SUFFIX,seaofsolitude.com
 DOMAIN-SUFFIX,seaporn.org
 DOMAIN-SUFFIX,search-start.org
 DOMAIN-SUFFIX,search.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searchtruth.com
 DOMAIN-SUFFIX,searx.me

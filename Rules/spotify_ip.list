@@ -1,6 +1,6 @@
 # NAME: spotify_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/spotify
-# UPDATED: 2026-12-06 09:42:14 (UTC+8)
+# UPDATED: 2026-12-07 09:52:31 (UTC+8)
 # TOTAL: 7
 IP-CIDR,35.186.224.0/24
 IP-CIDR,35.190.69.0/24

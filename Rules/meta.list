@@ -1,11 +1,28 @@
 # NAME: meta
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/meta
-# UPDATED: 2026-12-07 09:52:31 (UTC+8)
+# UPDATED: 2026-12-08 14:45:58 (UTC+8)
 # TOTAL: 555
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,developers.facebook.com
-DOMAIN-SUFFIX,faseboox.com
-DOMAIN-SUFFIX,facebookadvertisingsecrets.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,binoculus.com
+DOMAIN-SUFFIX,buyoculus.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculus-china.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculus2014.com
+DOMAIN-SUFFIX,oculus3d.com
+DOMAIN-SUFFIX,oculusblog.com
+DOMAIN-SUFFIX,oculusbrand.com
+DOMAIN-SUFFIX,oculuscasino.net
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusconnect.com
+DOMAIN-SUFFIX,oculusdiving.com
+DOMAIN-SUFFIX,oculusforbusiness.com
+DOMAIN-SUFFIX,oculusrift.com
+DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,powersunitedvr.com
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,wa.me
@@ -114,7 +131,7 @@ DOMAIN-SUFFIX,facebook.br
 DOMAIN-SUFFIX,facebook.ca
 DOMAIN-SUFFIX,facebook.cc
 DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,facebook.design
 DOMAIN-SUFFIX,facebook.hu
 DOMAIN-SUFFIX,facebook.in
 DOMAIN-SUFFIX,facebook.net
@@ -130,7 +147,7 @@ DOMAIN-SUFFIX,facebook30.com
 DOMAIN-SUFFIX,facebook30.net
 DOMAIN-SUFFIX,facebook30.org
 DOMAIN-SUFFIX,facebook4business.com
-DOMAIN-SUFFIX,favebook.com
+DOMAIN-SUFFIX,facebookadvertisingsecrets.com
 DOMAIN-SUFFIX,facebookatschool.com
 DOMAIN-SUFFIX,facebookawards.com
 DOMAIN-SUFFIX,facebookblueprint.net
@@ -280,9 +297,9 @@ DOMAIN-SUFFIX,fafacebook.com
 DOMAIN-SUFFIX,faicbooc.com
 DOMAIN-SUFFIX,fasebokk.com
 DOMAIN-SUFFIX,fasebook.com
-DOMAIN-SUFFIX,facebook.design
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,gfacecbook.com
+DOMAIN-SUFFIX,faseboox.com
+DOMAIN-SUFFIX,favebook.com
+DOMAIN-SUFFIX,faycbok.com
 DOMAIN-SUFFIX,fb.careers
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.gg
@@ -362,7 +379,7 @@ DOMAIN-SUFFIX,funnyfacebook.org
 DOMAIN-SUFFIX,futureofbusinesssurvey.org
 DOMAIN-SUFFIX,gacebook.com
 DOMAIN-SUFFIX,gameroom.com
-DOMAIN-SUFFIX,faycbok.com
+DOMAIN-SUFFIX,gfacecbook.com
 DOMAIN-SUFFIX,groups.com
 DOMAIN-SUFFIX,hackerfacebook.com
 DOMAIN-SUFFIX,hackfacebook.com
@@ -537,23 +554,6 @@ DOMAIN-SUFFIX,metaaiusercontent.com
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,vibes.ai
-DOMAIN-SUFFIX,binoculus.com
-DOMAIN-SUFFIX,buyoculus.com
-DOMAIN-SUFFIX,ocul.us
-DOMAIN-SUFFIX,powersunitedvr.com
-DOMAIN-SUFFIX,oculus-china.com
-DOMAIN-SUFFIX,oculus.com
-DOMAIN-SUFFIX,oculus2014.com
-DOMAIN-SUFFIX,oculus3d.com
-DOMAIN-SUFFIX,oculusblog.com
-DOMAIN-SUFFIX,oculusbrand.com
-DOMAIN-SUFFIX,oculuscasino.net
-DOMAIN-SUFFIX,oculuscdn.com
-DOMAIN-SUFFIX,oculusconnect.com
-DOMAIN-SUFFIX,oculusdiving.com
-DOMAIN-SUFFIX,oculusforbusiness.com
-DOMAIN-SUFFIX,oculusrift.com
-DOMAIN-SUFFIX,oculusvr.com
 DOMAIN-SUFFIX,analytics.facebook.com
 DOMAIN-SUFFIX,facebookads.com
 DOMAIN-SUFFIX,pixel.facebook.com

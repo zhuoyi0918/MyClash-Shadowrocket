@@ -1,6 +1,6 @@
 # NAME: telegram
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/telegram
-# UPDATED: 2026-12-11 18:16:10 (UTC+8)
+# UPDATED: 2026-12-12 18:33:00 (UTC+8)
 # TOTAL: 21
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app

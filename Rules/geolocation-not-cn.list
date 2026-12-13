@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-12-12 18:33:00 (UTC+8)
-# TOTAL: 35086
+# UPDATED: 2026-12-13 16:35:22 (UTC+8)
+# TOTAL: 35087
 DOMAIN,adobeereg.com
 DOMAIN,1password.drift.click
 DOMAIN,agb9r0ad.qllfkl.com
@@ -25863,6 +25863,7 @@ DOMAIN-SUFFIX,qviut.com
 DOMAIN-SUFFIX,qw56.cc
 DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwe328.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qxbbs.org
 DOMAIN-SUFFIX,qxcc.cc
 DOMAIN-SUFFIX,qxx24.com

@@ -1,6 +1,6 @@
 # NAME: netflix
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/netflix
-# UPDATED: 2026-12-12 18:33:00 (UTC+8)
+# UPDATED: 2026-12-13 16:35:22 (UTC+8)
 # TOTAL: 24
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.ca

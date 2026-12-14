@@ -1,6 +1,6 @@
 # NAME: private_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/private
-# UPDATED: 2026-12-13 16:35:22 (UTC+8)
+# UPDATED: 2026-12-14 16:59:12 (UTC+8)
 # TOTAL: 18
 IP-CIDR,10.0.0.0/8
 IP-CIDR,100.64.0.0/10

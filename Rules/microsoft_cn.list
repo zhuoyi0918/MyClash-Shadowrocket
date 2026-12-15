@@ -1,6 +1,6 @@
 # NAME: microsoft_cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/microsoft@cn
-# UPDATED: 2026-12-14 16:59:12 (UTC+8)
+# UPDATED: 2026-12-15 22:58:46 (UTC+8)
 # TOTAL: 189
 DOMAIN-SUFFIX,dynamics.cn
 DOMAIN-SUFFIX,engkoo.com
@@ -86,6 +86,21 @@ DOMAIN,vlportal.download.prss.microsoft.com
 DOMAIN,volic.download.prss.microsoft.com
 DOMAIN,vz.download.prss.microsoft.com
 DOMAIN,windbg.download.prss.microsoft.com
+DOMAIN-SUFFIX,bing.com.cn
+DOMAIN-SUFFIX,cn.bing.com
+DOMAIN-SUFFIX,cn.bing.net
+DOMAIN-SUFFIX,cn.mm.bing.net
+DOMAIN-SUFFIX,ditu.live.com
+DOMAIN-SUFFIX,r.bing.com
+DOMAIN-SUFFIX,th.bing.com
+DOMAIN,bj1.api.bing.com
+DOMAIN-SUFFIX,microsoftreactor.cn
+DOMAIN-SUFFIX,microsoftreactor.com.cn
+DOMAIN-SUFFIX,reactorms.com.cn
+DOMAIN,download.visualstudio.microsoft.com
+DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN-SUFFIX,microsoftnews.cn
+DOMAIN-SUFFIX,msn.cn
 DOMAIN-SUFFIX,xboxlive.cn
 DOMAIN-SUFFIX,21vbc.com
 DOMAIN-SUFFIX,21vbluecloud.com
@@ -176,18 +191,3 @@ DOMAIN-SUFFIX,azure-dns-7.cn
 DOMAIN-SUFFIX,azure-dns-8.cn
 DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns-10.cn
-DOMAIN-SUFFIX,bing.com.cn
-DOMAIN-SUFFIX,cn.bing.com
-DOMAIN-SUFFIX,cn.bing.net
-DOMAIN-SUFFIX,cn.mm.bing.net
-DOMAIN-SUFFIX,ditu.live.com
-DOMAIN-SUFFIX,r.bing.com
-DOMAIN-SUFFIX,th.bing.com
-DOMAIN,bj1.api.bing.com
-DOMAIN-SUFFIX,microsoftreactor.cn
-DOMAIN-SUFFIX,microsoftreactor.com.cn
-DOMAIN-SUFFIX,reactorms.com.cn
-DOMAIN,download.visualstudio.microsoft.com
-DOMAIN,vscode.download.prss.microsoft.com
-DOMAIN-SUFFIX,microsoftnews.cn
-DOMAIN-SUFFIX,msn.cn

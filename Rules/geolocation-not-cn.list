@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-12-15 22:58:46 (UTC+8)
-# TOTAL: 35087
+# UPDATED: 2026-12-16 17:12:10 (UTC+8)
+# TOTAL: 35091
 DOMAIN,adobeereg.com
 DOMAIN,1password.drift.click
 DOMAIN,agb9r0ad.qllfkl.com
@@ -6776,6 +6776,7 @@ DOMAIN-SUFFIX,alettaoceanlive.com
 DOMAIN-SUFFIX,alexa.com
 DOMAIN-SUFFIX,alexanderstreet.com
 DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alforattv.net
 DOMAIN-SUFFIX,algoritmika.org
 DOMAIN-SUFFIX,alhayat.com
@@ -29168,6 +29169,7 @@ DOMAIN-SUFFIX,timesnownews.com
 DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timi1.me
 DOMAIN-SUFFIX,timi1.tv
@@ -29766,6 +29768,7 @@ DOMAIN-SUFFIX,twavi.com
 DOMAIN-SUFFIX,twavking.com
 DOMAIN-SUFFIX,twbbs.org
 DOMAIN-SUFFIX,twblogger.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,tweakadmin.com
 DOMAIN-SUFFIX,tweakfilms.com
@@ -33359,6 +33362,7 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,youtrannytube.com
 DOMAIN-SUFFIX,youtu555.cc
 DOMAIN-SUFFIX,youtu555.net
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.co
 DOMAIN-SUFFIX,youtube.com

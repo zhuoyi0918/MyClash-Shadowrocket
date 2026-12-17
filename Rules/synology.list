@@ -1,6 +1,6 @@
 # NAME: synology
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/synology
-# UPDATED: 2026-12-16 17:12:10 (UTC+8)
+# UPDATED: 2026-12-17 09:25:19 (UTC+8)
 # TOTAL: 20
 DOMAIN-SUFFIX,gofile.me
 DOMAIN-SUFFIX,quickconnect.to

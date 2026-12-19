@@ -1,11 +1,7 @@
 # NAME: games_cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-games@cn
-# UPDATED: 2026-12-19 07:43:16 (UTC+8)
+# UPDATED: 2026-12-20 07:02:41 (UTC+8)
 # TOTAL: 37
-DOMAIN-SUFFIX,leagueoflegends.cn
-DOMAIN-SUFFIX,lpl.com.cn
-DOMAIN-SUFFIX,yostar.cn
-DOMAIN,gog.qtlglb.com
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,csgo.com.cn
@@ -25,8 +21,12 @@ DOMAIN,lv.queniujq.cn
 DOMAIN,xz.pphimalayanrt.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,gstore.val.manlaxy.com
+DOMAIN-SUFFIX,leagueoflegends.cn
+DOMAIN-SUFFIX,lpl.com.cn
 DOMAIN-SUFFIX,xboxlive.cn
 DOMAIN-SUFFIX,bluearchive-cn.com
+DOMAIN-SUFFIX,yostar.cn
+DOMAIN,gog.qtlglb.com
 DOMAIN-SUFFIX,legendofzelda.cn
 DOMAIN-SUFFIX,legendofzelda.com.cn
 DOMAIN-SUFFIX,miitomo.com.cn

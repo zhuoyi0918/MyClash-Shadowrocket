@@ -1,6 +1,6 @@
 # NAME: github
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/github
-# UPDATED: 2026-12-22 10:09:48 (UTC+8)
+# UPDATED: 2026-12-23 08:29:43 (UTC+8)
 # TOTAL: 66
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com

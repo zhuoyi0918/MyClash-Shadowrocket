@@ -1,6 +1,6 @@
 # NAME: google_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/google
-# UPDATED: 2026-12-22 10:09:48 (UTC+8)
+# UPDATED: 2026-12-23 08:29:43 (UTC+8)
 # TOTAL: 1016
 IP-CIDR,1.179.112.0/21
 IP-CIDR,2.56.250.0/24

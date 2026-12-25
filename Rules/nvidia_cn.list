@@ -1,6 +1,6 @@
 # NAME: nvidia_cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/nvidia@cn
-# UPDATED: 2026-12-25 08:15:46 (UTC+8)
+# UPDATED: 2026-12-26 07:59:41 (UTC+8)
 # TOTAL: 4
 DOMAIN-SUFFIX,geforce.cn
 DOMAIN-SUFFIX,gputechconf.cn

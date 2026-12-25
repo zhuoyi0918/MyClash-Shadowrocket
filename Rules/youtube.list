@@ -1,6 +1,6 @@
 # NAME: youtube
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/youtube
-# UPDATED: 2026-12-25 08:15:46 (UTC+8)
+# UPDATED: 2026-12-26 07:59:41 (UTC+8)
 # TOTAL: 179
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,youtube

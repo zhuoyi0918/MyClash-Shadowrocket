@@ -1,20 +1,19 @@
 # NAME: twitter
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/twitter
-# UPDATED: 2026-12-26 07:59:41 (UTC+8)
+# UPDATED: 2026-12-27 07:40:39 (UTC+8)
 # TOTAL: 24
-DOMAIN-SUFFIX,twitter.jp
-DOMAIN-SUFFIX,twitter.biz
+DOMAIN-SUFFIX,cms-twdigitalassets.com
+DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,tellapart.com
 DOMAIN-SUFFIX,tweetdeck.com
 DOMAIN-SUFFIX,twimg.com
-DOMAIN-SUFFIX,twittercommunity.com
-DOMAIN-SUFFIX,x.com
-DOMAIN-SUFFIX,twitter.com
-DOMAIN-SUFFIX,periscope.tv
-DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,twitpic.com
+DOMAIN-SUFFIX,twitter.biz
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twitter.jp
+DOMAIN-SUFFIX,twittercommunity.com
 DOMAIN-SUFFIX,twitterflightschool.com
 DOMAIN-SUFFIX,twitterinc.com
 DOMAIN-SUFFIX,twitteroauth.com
@@ -24,5 +23,6 @@ DOMAIN-SUFFIX,twttr.com
 DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,vine.co
+DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.map.fastly.net
 DOMAIN-SUFFIX,ads-twitter.com

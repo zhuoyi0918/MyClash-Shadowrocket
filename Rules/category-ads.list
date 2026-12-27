@@ -1,6 +1,6 @@
 # NAME: category-ads
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-ads
-# UPDATED: 2026-12-27 07:40:39 (UTC+8)
+# UPDATED: 2026-12-28 07:56:00 (UTC+8)
 # TOTAL: 1311
 DOMAIN,logs.ads.vungle.com
 DOMAIN-SUFFIX,1rtb.com

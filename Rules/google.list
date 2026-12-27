@@ -1,6 +1,6 @@
 # NAME: google
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/google
-# UPDATED: 2026-12-27 07:40:39 (UTC+8)
+# UPDATED: 2026-12-28 07:56:00 (UTC+8)
 # TOTAL: 1098
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN,analytics.google.com

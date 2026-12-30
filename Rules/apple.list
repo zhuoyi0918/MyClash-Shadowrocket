@@ -1,7 +1,7 @@
 # NAME: apple
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/apple
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 1673
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 1674
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
@@ -1413,6 +1413,7 @@ DOMAIN,amp-api.apps.apple.com
 DOMAIN,api-edge.apps.apple.com
 DOMAIN,communities.apple.com
 DOMAIN,configuration.ls.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,discussionschinese.apple.com
 DOMAIN,fides-pol.apple.com
 DOMAIN,gspe12-cn-ssl.ls.apple.com

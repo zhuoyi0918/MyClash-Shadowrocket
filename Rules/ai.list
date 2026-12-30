@@ -1,7 +1,7 @@
 # NAME: ai
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-ai-!cn
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 253
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 255
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
@@ -38,6 +38,7 @@ DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
@@ -232,6 +233,7 @@ DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,coderabbit.gallery.vsassets.io

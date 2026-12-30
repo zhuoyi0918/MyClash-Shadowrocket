@@ -1,7 +1,7 @@
 # NAME: geolocation-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-cn
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 8184
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 8185
 DOMAIN,api.blipsandchitz.me
 DOMAIN,p1-juejin.byteimg.com
 DOMAIN,p2-juejin.byteimg.com
@@ -2281,6 +2281,7 @@ DOMAIN-SUFFIX,douban.fm
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com

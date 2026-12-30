@@ -1,7 +1,7 @@
 # NAME: apple_cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/apple@cn
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 304
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 305
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple-appstore.cn
@@ -47,6 +47,7 @@ DOMAIN,amp-api.apps.apple.com
 DOMAIN,api-edge.apps.apple.com
 DOMAIN,communities.apple.com
 DOMAIN,configuration.ls.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,discussionschinese.apple.com
 DOMAIN,fides-pol.apple.com
 DOMAIN,gspe12-cn-ssl.ls.apple.com

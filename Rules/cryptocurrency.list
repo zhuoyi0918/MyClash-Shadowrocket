@@ -1,7 +1,7 @@
 # NAME: cryptocurrency
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-cryptocurrency
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 248
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 249
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
 DOMAIN,bybit-exchange.github.io
@@ -176,6 +176,7 @@ DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nexo.com
 DOMAIN-SUFFIX,nexo.io
 DOMAIN-SUFFIX,nftstatic.com

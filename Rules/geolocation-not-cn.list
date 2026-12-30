@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-12-28 07:56:00 (UTC+8)
-# TOTAL: 35173
+# UPDATED: 2026-12-30 09:20:45 (UTC+8)
+# TOTAL: 35179
 DOMAIN,adobeereg.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,1password.drift.click
@@ -28216,6 +28216,7 @@ DOMAIN-SUFFIX,steemit.com
 DOMAIN-SUFFIX,steezylist.com
 DOMAIN-SUFFIX,steganos.com
 DOMAIN-SUFFIX,steganos.net
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,stellasora.global
 DOMAIN-SUFFIX,stepchina.com
 DOMAIN-SUFFIX,stepdaughter.love
@@ -30329,6 +30330,7 @@ DOMAIN-SUFFIX,v2box.net
 DOMAIN-SUFFIX,v2cross.com
 DOMAIN-SUFFIX,v2ex.co
 DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro
 DOMAIN-SUFFIX,v2fly.org
 DOMAIN-SUFFIX,v2ny.com
 DOMAIN-SUFFIX,v2ph.com
@@ -33456,6 +33458,7 @@ DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtube.hk
 DOMAIN-SUFFIX,youtube.me
 DOMAIN-SUFFIX,youtube.tv
+DOMAIN-SUFFIX,youtubebrandcast.com
 DOMAIN-SUFFIX,youtubecisco.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubefanfest.com
@@ -33463,7 +33466,9 @@ DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubego.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubemusic.com
 DOMAIN-SUFFIX,youtubers.me
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-SUFFIX,youtubeunblocked.live
 DOMAIN-SUFFIX,youtubewebproxy.com
 DOMAIN-SUFFIX,youversion.com
@@ -35118,6 +35123,7 @@ DOMAIN-SUFFIX,yesasia.com.hk
 DOMAIN-SUFFIX,yj1.bt7086.rocks
 DOMAIN-SUFFIX,ykztin.jstv9170.com
 DOMAIN-SUFFIX,yomiuri-shimbun.pressreader.com
+DOMAIN-SUFFIX,youtube.co.me
 DOMAIN-SUFFIX,youtube.com.co
 DOMAIN-SUFFIX,youtube.com.hk
 DOMAIN-SUFFIX,zh-hans.cfsh99.com

@@ -1,7 +1,7 @@
 # NAME: google
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/google
-# UPDATED: 2026-12-30 09:20:45 (UTC+8)
-# TOTAL: 1119
+# UPDATED: 2026-12-31 09:03:11 (UTC+8)
+# TOTAL: 1120
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN,analytics.google.com
 DOMAIN,android.googlesource.com
@@ -346,6 +346,7 @@ DOMAIN-SUFFIX,google-access.net
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as

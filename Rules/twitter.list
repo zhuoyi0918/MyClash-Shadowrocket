@@ -1,7 +1,7 @@
 # NAME: twitter
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/twitter
-# UPDATED: 2026-12-30 09:20:45 (UTC+8)
-# TOTAL: 25
+# UPDATED: 2026-12-31 09:03:11 (UTC+8)
+# TOTAL: 26
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
@@ -26,4 +26,5 @@ DOMAIN-SUFFIX,vine.co
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.map.fastly.net
 DOMAIN-SUFFIX,ads-twitter.com
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io

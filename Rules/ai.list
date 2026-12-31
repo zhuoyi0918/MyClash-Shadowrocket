@@ -1,7 +1,7 @@
 # NAME: ai
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-ai-!cn
-# UPDATED: 2026-12-30 09:20:45 (UTC+8)
-# TOTAL: 255
+# UPDATED: 2026-12-31 09:03:11 (UTC+8)
+# TOTAL: 256
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
@@ -123,6 +123,7 @@ DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grokbot.com

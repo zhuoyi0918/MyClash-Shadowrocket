@@ -1,7 +1,7 @@
 # NAME: geolocation-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-cn
-# UPDATED: 2026-12-31 09:03:11 (UTC+8)
-# TOTAL: 8213
+# UPDATED: 2027-01-01 09:24:29 (UTC+8)
+# TOTAL: 8217
 DOMAIN,api.blipsandchitz.me
 DOMAIN,p1-juejin.byteimg.com
 DOMAIN,p2-juejin.byteimg.com
@@ -1339,6 +1339,7 @@ DOMAIN-SUFFIX,cardbaobao.com
 DOMAIN-SUFFIX,carnoc.com
 DOMAIN-SUFFIX,cas.cn
 DOMAIN-SUFFIX,casarte.com
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,cbinews.com
 DOMAIN-SUFFIX,cbjq.com
 DOMAIN-SUFFIX,cbn.cn
@@ -2471,6 +2472,7 @@ DOMAIN-SUFFIX,eebbk.net
 DOMAIN-SUFFIX,eefcdn.com
 DOMAIN-SUFFIX,eefocus.com
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,egsea.com
 DOMAIN-SUFFIX,ehaier.com
@@ -4849,6 +4851,7 @@ DOMAIN-SUFFIX,nfpeople.com
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,ngarihealth.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,nic.xin
 DOMAIN-SUFFIX,nicaifu.com
@@ -4985,6 +4988,7 @@ DOMAIN-SUFFIX,originalimg.com
 DOMAIN-SUFFIX,originalstatic.com
 DOMAIN-SUFFIX,originalvod.com
 DOMAIN-SUFFIX,osbdf.com
+DOMAIN-SUFFIX,oschina.cn
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,oshwhub.com
 DOMAIN-SUFFIX,ottcn.com

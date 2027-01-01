@@ -1,6 +1,6 @@
 # NAME: apple
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/apple
-# UPDATED: 2026-12-31 09:03:11 (UTC+8)
+# UPDATED: 2027-01-01 09:24:29 (UTC+8)
 # TOTAL: 1674
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com

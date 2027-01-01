@@ -1,7 +1,7 @@
 # NAME: geolocation-not-cn
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/geolocation-!cn
-# UPDATED: 2026-12-31 09:03:11 (UTC+8)
-# TOTAL: 35183
+# UPDATED: 2027-01-01 09:24:29 (UTC+8)
+# TOTAL: 35187
 DOMAIN,adobeereg.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,1password.drift.click
@@ -6391,6 +6391,7 @@ DOMAIN-SUFFIX,adpornu.xyz
 DOMAIN-SUFFIX,ads-pixiv.net
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,adsafeprotected.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -9560,6 +9561,7 @@ DOMAIN-SUFFIX,blurams.com
 DOMAIN-SUFFIX,blylq.buzz
 DOMAIN-SUFFIX,blyy3.com
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bm44666.com
 DOMAIN-SUFFIX,bm990.com
 DOMAIN-SUFFIX,bmdru.com
@@ -23721,6 +23723,7 @@ DOMAIN-SUFFIX,nudelive.com
 DOMAIN-SUFFIX,nudematurewomenpics.com
 DOMAIN-SUFFIX,nudemilfporn.com
 DOMAIN-SUFFIX,nudemy.com
+DOMAIN-SUFFIX,nudeov.com
 DOMAIN-SUFFIX,nudes7.com
 DOMAIN-SUFFIX,nudespree.com
 DOMAIN-SUFFIX,nudeteen.org
@@ -26815,6 +26818,7 @@ DOMAIN-SUFFIX,screenwisetrends.com
 DOMAIN-SUFFIX,screenwisetrendspanel.com
 DOMAIN-SUFFIX,screw-my-wife.com
 DOMAIN-SUFFIX,scribd.com
+DOMAIN-SUFFIX,scriptcat.org
 DOMAIN-SUFFIX,scriptspot.com
 DOMAIN-SUFFIX,scriptwrapper.com
 DOMAIN-SUFFIX,scrolller.com

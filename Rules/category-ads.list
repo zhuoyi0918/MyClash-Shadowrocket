@@ -1,7 +1,7 @@
 # NAME: category-ads
 # SOURCE: appshubcc/bett-rules@meta geo/geosite/category-ads
-# UPDATED: 2026-12-31 09:03:11 (UTC+8)
-# TOTAL: 1313
+# UPDATED: 2027-01-01 09:24:29 (UTC+8)
+# TOTAL: 1314
 DOMAIN,logs.ads.vungle.com
 DOMAIN-SUFFIX,1rtb.com
 DOMAIN-SUFFIX,2no.co
@@ -925,6 +925,7 @@ DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,2mdn.net
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com

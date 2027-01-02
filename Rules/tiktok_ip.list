@@ -1,6 +1,6 @@
 # NAME: tiktok_ip
 # SOURCE: appshubcc/bett-rules@meta geo/geoip/tiktok
-# UPDATED: 2027-01-01 09:24:29 (UTC+8)
+# UPDATED: 2027-01-02 09:13:21 (UTC+8)
 # TOTAL: 42
 IP-CIDR,71.18.0.0/17
 IP-CIDR,71.18.128.0/18
